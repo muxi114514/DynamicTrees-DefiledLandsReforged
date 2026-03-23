@@ -1,0 +1,14 @@
+{
+    "family": "dtdl:tenebra",
+    "tapering": 0.3,
+    "signal_energy": 12.0,
+    "up_probability": 4,
+    "lowest_branch_height": 3,
+    "growth_rate": 0.8,
+    "leaves_properties": "dtdl:tenebra",
+    "primitive_sapling": "defiledlands:tenebra_sapling",
+    "acceptable_soils": [
+        "dirt_like"
+    ],
+    "can_bone_meal_tree": true
+}

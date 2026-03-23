@@ -1,0 +1,7 @@
+{
+    "loader": "dynamictrees:branch",
+    "textures": {
+        "bark": "defiledlands:block/tenebra_log",
+        "rings": "defiledlands:block/tenebra_log_top"
+    }
+}

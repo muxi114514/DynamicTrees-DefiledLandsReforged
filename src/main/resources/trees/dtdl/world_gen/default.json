@@ -1,0 +1,63 @@
+[
+    {
+        "select": {
+            "name": "defiledlands:forest_tenebra"
+        },
+        "apply": {
+            "species": "dtdl:tenebra",
+            "density": [
+                0.6
+            ],
+            "chance": 0.8,
+            "forestness": 1.0
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:swamp_defiled"
+        },
+        "apply": {
+            "species": "dtdl:tenebra",
+            "density": [
+                0.2
+            ],
+            "chance": 0.5
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:hills_defiled"
+        },
+        "apply": {
+            "species": "dtdl:tenebra",
+            "density": [
+                0.1
+            ],
+            "chance": 0.3
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:plains_defiled"
+        },
+        "apply": {
+            "species": "dtdl:tenebra",
+            "density": [
+                0.05
+            ],
+            "chance": 0.1
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:desert_defiled"
+        },
+        "apply": {
+            "species": "dtdl:tenebra",
+            "density": [
+                0.02
+            ],
+            "chance": 0.1
+        }
+    }
+]

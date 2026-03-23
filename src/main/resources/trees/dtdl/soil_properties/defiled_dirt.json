@@ -1,0 +1,6 @@
+{
+    "primitive_soil": "defiledlands:defiled_dirt",
+    "acceptable_soils": [
+        "dirt_like"
+    ]
+}

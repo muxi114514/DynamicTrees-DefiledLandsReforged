@@ -1,0 +1,47 @@
+[
+    {
+        "select": {
+            "name": "defiledlands:forest_tenebra"
+        },
+        "cancellers": {
+            "type": "tree",
+            "namespace": "minecraft"
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:swamp_defiled"
+        },
+        "cancellers": {
+            "type": "tree",
+            "namespace": "minecraft"
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:hills_defiled"
+        },
+        "cancellers": {
+            "type": "tree",
+            "namespace": "minecraft"
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:plains_defiled"
+        },
+        "cancellers": {
+            "type": "tree",
+            "namespace": "minecraft"
+        }
+    },
+    {
+        "select": {
+            "name": "defiledlands:desert_defiled"
+        },
+        "cancellers": {
+            "type": "tree",
+            "namespace": "minecraft"
+        }
+    }
+]

@@ -1,0 +1,7 @@
+{
+    "common_leaves": "dtdl:tenebra",
+    "common_species": "dtdl:tenebra",
+    "primitive_log": "defiledlands:tenebra_log",
+    "primitive_stripped_log": "defiledlands:tenebra_log",
+    "max_branch_radius": 8
+}
