@@ -12,9 +12,6 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
-/**
- * 动态树 - 污秽之地联动模组主类。
- */
 @Mod(DynamicTreesDefiledLands.MOD_ID)
 public class DynamicTreesDefiledLands {
     public static final String MOD_ID = "dtdl";
@@ -24,7 +21,6 @@ public class DynamicTreesDefiledLands {
         modEventBus.addListener(this::commonSetup);
         modEventBus.addListener(this::gatherData);
 
-        // 让DT扫描 trees/dtdl/ 目录下的JSON数据
         RegistryHandler.setup(MOD_ID);
     }
 
